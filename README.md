@@ -38,4 +38,7 @@ I’ve built <strong>e-commerce websites</strong> with cart, coupon and order tr
 
 # 📊 GitHub Stats:
 
-![](https://github-stats-extended.vercel.app/api?username=HamzaNecare&theme=dark&hide_border=false&include_all_commits=false)
+<p>
+  <img src="https://github-stats-extended.vercel.app/api?username=HamzaNecare&theme=dark&show_icons=true&include_all_commits=true&count_private=true&hide=stars,issues&hide_rank=true&hide_border=false" height="165" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com/?user=HamzaNecare&theme=dark&hide_border=false" height="165" alt="GitHub Streak" />
+</p>
