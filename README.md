@@ -7,7 +7,7 @@ I’ve built <strong>e-commerce websites</strong> with cart, coupon and order tr
 
 
 
-# 💻 Teknolojiler:
+# 💻 Tech Stack:
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=dotnet&logoColor=white)
 ![ASP.NET Core MVC](https://img.shields.io/badge/ASP.NET_Core_MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
@@ -36,6 +36,6 @@ I’ve built <strong>e-commerce websites</strong> with cart, coupon and order tr
 ![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
 
 
-# 📊 GitHub İstatistikleri:
+# 📊 GitHub Stats:
 
 ![](https://github-stats-extended.vercel.app/api?username=HamzaNecare&theme=dark&hide_border=false&include_all_commits=false)
