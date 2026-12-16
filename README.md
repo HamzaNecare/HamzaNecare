@@ -6,8 +6,6 @@ I’ve built <strong>e-commerce websites</strong> with cart, coupon and order tr
 
 
 
-## 🌐 Sosyal:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hamzaugurnecare/) [![E-posta](https://img.shields.io/badge/E--posta-D14836?logo=gmail&logoColor=white)](mailto:necarehamza@gmail.com)
 
 # 💻 Teknolojiler:
 
